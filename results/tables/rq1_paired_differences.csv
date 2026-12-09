@@ -1,0 +1,6 @@
+Comparison,Delta AUPRC,Delta AUPRC 95% CI,Delta AUPRC > 0 (share of resamples),Delta AUROC,Delta AUROC 95% CI,Delta AUROC > 0 (share of resamples),Splits where reference has higher AUPRC
+lightgbm - logreg_l2,0.024,"[0.0157, 0.0329]",1.0,0.0119,"[0.0061, 0.0184]",1.0,5 of 5
+lightgbm - logreg_l1,0.0247,"[0.0170, 0.0333]",1.0,0.0115,"[0.0058, 0.0176]",1.0,5 of 5
+lightgbm - random_forest,0.0127,"[0.0066, 0.0190]",1.0,0.007,"[0.0022, 0.0117]",0.998,4 of 5
+lightgbm - xgboost,0.0055,"[0.0012, 0.0093]",0.988,0.0017,"[-0.0011, 0.0044]",0.884,2 of 5
+lightgbm - mlp,0.0212,"[0.0113, 0.0300]",1.0,0.0151,"[0.0085, 0.0220]",1.0,5 of 5

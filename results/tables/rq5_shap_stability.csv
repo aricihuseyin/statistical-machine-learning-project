@@ -1,0 +1,4 @@
+Scope,Rankings,Pairs,Top-10 Jaccard,Kendall tau
+"Bootstrap refits of lightgbm (training patients resampled, primary split)",30,435,0.685 +/- 0.118 (min 0.429),0.398 +/- 0.154 (min -0.061)
+lightgbm across the 5 patient-level splits,5,10,0.758 +/- 0.078 (min 0.667),0.558 +/- 0.101 (min 0.455)
+"Across the 6 models (same test encounters, primary split)",6,15,0.565 +/- 0.176 (min 0.250),0.294 +/- 0.204 (min 0.000)

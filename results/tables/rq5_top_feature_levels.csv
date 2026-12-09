@@ -1,0 +1,26 @@
+Feature level,Mean_Abs_SHAP
+number_inpatient,0.28827
+discharge_disposition_id_1,0.16423
+age_num,0.06797
+number_diagnoses,0.05521
+time_in_hospital,0.04815
+payer_code_Missing,0.04413
+num_medications,0.04089
+number_emergency,0.04042
+discharge_disposition_id_22,0.0378
+diabetesMed_No,0.03488
+diag_1_grp_Circulatory,0.03166
+insulin_No,0.0313
+num_lab_procedures,0.02998
+discharge_disposition_id_3,0.02908
+medical_specialty_Missing,0.02475
+diag_1_grp_Respiratory,0.02438
+insulin_Down,0.02221
+A1Cresult_None,0.02014
+num_procedures,0.02001
+admission_source_id_7,0.01731
+diag_2_grp_Diabetes,0.01617
+metformin_No,0.01531
+discharge_disposition_id_5,0.0152
+discharge_disposition_id_6,0.01287
+diag_2_grp_Neoplasms,0.01182

@@ -1,0 +1,7 @@
+Model,Tuned parameters (primary split),CV AUPRC on training sets (Mean +/- Std)
+logreg_l2,{'C': 0.2537815508265665},0.2130 +/- 0.0029
+logreg_l1,{'C': 0.2537815508265665},0.2134 +/- 0.0027
+random_forest,"{'n_estimators': 300, 'max_depth': 10, 'min_samples_leaf': 3}",0.2247 +/- 0.0038
+lightgbm,"{'n_estimators': 350, 'max_depth': 8, 'num_leaves': 57, 'learning_rate': 0.01933341550422516, 'subsample': 0.8547415868102105, 'colsample_bytree': 0.8487139681204678, 'min_child_samples': 14}",0.2303 +/- 0.0020
+xgboost,"{'n_estimators': 300, 'max_depth': 5, 'learning_rate': 0.02760454386241557, 'subsample': 0.6141382837253762, 'colsample_bytree': 0.6216233471729155}",0.2295 +/- 0.0029
+mlp,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.002537815508265664, 'learning_rate_init': 0.0026070247583707684}",0.2157 +/- 0.0016

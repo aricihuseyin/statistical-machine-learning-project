@@ -1,0 +1,3 @@
+Method,Deferred to clinician (%),Retained (%),Accuracy on retained (%),Error on retained (%),Retained flagged as readmission (%),PPV on retained (%),NPV on retained (%),Sensitivity on retained (%),Readmission rate among retained (%),All readmissions kept and flagged (%)
+Standard split conformal,4.25 +/- 0.58,95.75 +/- 0.58,89.80 +/- 0.31,10.20 +/- 0.31,0.00 +/- 0.00,100.00 +/- 0.00,89.80 +/- 0.31,0.03 +/- 0.03,10.20 +/- 0.31,0.03 +/- 0.02
+Mondrian (class-conditional),64.53 +/- 1.06,35.47 +/- 1.06,71.74 +/- 1.00,28.26 +/- 1.00,33.94 +/- 1.87,26.78 +/- 0.53,94.83 +/- 0.33,72.63 +/- 2.98,12.51 +/- 0.38,28.54 +/- 1.43

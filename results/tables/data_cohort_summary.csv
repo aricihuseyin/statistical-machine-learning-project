@@ -1,0 +1,12 @@
+item,value
+Encounters in the raw file,101766
+Patients in the raw file,71518
+Excluded discharge disposition ids,11 13 14 19 20 21
+Encounters removed (death or hospice),2423
+Encounters in the cohort,99343
+Patients in the cohort,69990
+Readmitted within 30 days (%),11.39
+Encounters per patient (mean),1.42
+Distinct ICD-9 codes in diag_1..diag_3,913
+Numeric features,9
+Categorical features,38
